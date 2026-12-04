@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "importance": 9.9,
+    "importance": 9.8,
     "tags": [
       "family",
       "lineage"
@@ -37,7 +37,7 @@
   },
   {
     "id": 5,
-    "importance": 6.200000000000006,
+    "importance": 6.100000000000007,
     "tags": [
       "conflict",
       "temple"
@@ -46,7 +46,7 @@
   },
   {
     "id": 6,
-    "importance": 8.400000000000006,
+    "importance": 8.300000000000006,
     "tags": [
       "monument",
       "sealed_areas"
@@ -55,7 +55,7 @@
   },
   {
     "id": 7,
-    "importance": 9.9,
+    "importance": 9.8,
     "tags": [
       "monument",
       "personal_experience"
@@ -64,7 +64,7 @@
   },
   {
     "id": 8,
-    "importance": 8.200000000000006,
+    "importance": 8.100000000000007,
     "tags": [
       "monument",
       "disappearance"
@@ -73,7 +73,7 @@
   },
   {
     "id": 9,
-    "importance": 4.200000000000006,
+    "importance": 4.100000000000007,
     "tags": [
       "opinion",
       "monument"
@@ -82,7 +82,7 @@
   },
   {
     "id": 10,
-    "importance": 4.200000000000006,
+    "importance": 4.100000000000007,
     "tags": [
       "research",
       "history"
@@ -91,7 +91,7 @@
   },
   {
     "id": 11,
-    "importance": 4.200000000000006,
+    "importance": 4.100000000000007,
     "tags": [
       "family",
       "concern"
@@ -100,7 +100,7 @@
   },
   {
     "id": 12,
-    "importance": 3.200000000000003,
+    "importance": 3.1000000000000028,
     "tags": [
       "social",
       "outsider"
@@ -109,7 +109,7 @@
   },
   {
     "id": 13,
-    "importance": 6.200000000000006,
+    "importance": 6.100000000000007,
     "tags": [
       "origin",
       "village"
