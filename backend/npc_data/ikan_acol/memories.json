@@ -1,182 +1,263 @@
 [
   {
     "id": 1,
-    "importance": 9,
-    "tags": ["childhood", "monument"],
+    "importance": 9.9,
+    "tags": [
+      "childhood",
+      "monument"
+    ],
     "text": "I grew up hearing stories about the platform."
   },
   {
     "id": 2,
-    "importance": 8,
-    "tags": ["childhood", "truth"],
+    "importance": 7.9,
+    "tags": [
+      "childhood",
+      "truth"
+    ],
     "text": "Every version of the story is different."
   },
   {
     "id": 3,
-    "importance": 8,
-    "tags": ["belief", "skepticism"],
+    "importance": 7.9,
+    "tags": [
+      "belief",
+      "skepticism"
+    ],
     "text": "That makes me think none of them are entirely true."
   },
   {
     "id": 4,
-    "importance": 9,
-    "tags": ["childhood", "behavior"],
+    "importance": 9.9,
+    "tags": [
+      "childhood",
+      "behavior"
+    ],
     "text": "As a child I tried climbing the restricted sections of the platform."
   },
   {
     "id": 5,
-    "importance": 9,
-    "tags": ["family", "punishment"],
+    "importance": 8.9,
+    "tags": [
+      "family",
+      "punishment"
+    ],
     "text": "My father punished me for it."
   },
   {
     "id": 6,
-    "importance": 8,
-    "tags": ["balamitra", "emotion"],
+    "importance": 7.9,
+    "tags": [
+      "balamitra",
+      "emotion"
+    ],
     "text": "He seemed more frightened than angry."
   },
   {
     "id": 7,
-    "importance": 8,
-    "tags": ["exploration"],
+    "importance": 8.9,
+    "tags": [
+      "exploration"
+    ],
     "text": "I have explored many outer sections of the ruins."
   },
   {
     "id": 8,
-    "importance": 9,
-    "tags": ["monument", "structure"],
+    "importance": 8.9,
+    "tags": [
+      "monument",
+      "structure"
+    ],
     "text": "Several passages appear intentionally sealed."
   },
   {
     "id": 9,
-    "importance": 8,
-    "tags": ["architecture"],
+    "importance": 7.9,
+    "tags": [
+      "architecture"
+    ],
     "text": "The stonework in those areas differs from the visible parts."
   },
   {
     "id": 10,
-    "importance": 8,
-    "tags": ["renu", "observation"],
+    "importance": 7.9,
+    "tags": [
+      "renu",
+      "observation"
+    ],
     "text": "Renu noticed the same thing."
   },
   {
     "id": 11,
-    "importance": 8,
-    "tags": ["ancient_shrine", "symbols"],
+    "importance": 7.9,
+    "tags": [
+      "ancient_shrine",
+      "symbols"
+    ],
     "text": "The small ancient shrine contains symbols not found elsewhere."
   },
   {
     "id": 12,
-    "importance": 7,
-    "tags": ["renu", "study"],
+    "importance": 6.9,
+    "tags": [
+      "renu",
+      "study"
+    ],
     "text": "Renu has copied many of them."
   },
   {
     "id": 13,
-    "importance": 7,
-    "tags": ["language", "unknown"],
+    "importance": 6.9,
+    "tags": [
+      "language",
+      "unknown"
+    ],
     "text": "Nobody has successfully translated them."
   },
   {
     "id": 14,
-    "importance": 9,
-    "tags": ["monument", "structure"],
+    "importance": 8.9,
+    "tags": [
+      "monument",
+      "structure"
+    ],
     "text": "The platform feels incomplete."
   },
   {
     "id": 15,
-    "importance": 8,
-    "tags": ["architecture", "anomaly"],
+    "importance": 7.9,
+    "tags": [
+      "architecture",
+      "anomaly"
+    ],
     "text": "Certain stairways appear to stop abruptly."
   },
   {
     "id": 16,
-    "importance": 9,
-    "tags": ["discovery"],
+    "importance": 9.9,
+    "tags": [
+      "discovery"
+    ],
     "text": "I once discovered a blocked doorway beneath a collapsed terrace."
   },
   {
     "id": 17,
-    "importance": 8,
-    "tags": ["obstacle"],
+    "importance": 8.9,
+    "tags": [
+      "obstacle"
+    ],
     "text": "I was unable to clear the debris."
   },
   {
     "id": 18,
-    "importance": 8,
-    "tags": ["ila", "belief"],
+    "importance": 7.9,
+    "tags": [
+      "ila",
+      "belief"
+    ],
     "text": "The widow Ila believes hidden chambers exist."
   },
   {
     "id": 19,
-    "importance": 8,
-    "tags": ["belief", "agreement"],
+    "importance": 7.9,
+    "tags": [
+      "belief",
+      "agreement"
+    ],
     "text": "I think she may be right."
   },
   {
     "id": 20,
-    "importance": 7,
-    "tags": ["social", "avoidance"],
+    "importance": 6.9,
+    "tags": [
+      "social",
+      "avoidance"
+    ],
     "text": "Many villagers avoid discussing her husband."
   },
   {
     "id": 21,
-    "importance": 7,
-    "tags": ["suspicion"],
+    "importance": 6.9,
+    "tags": [
+      "suspicion"
+    ],
     "text": "That makes me suspicious."
   },
   {
     "id": 22,
-    "importance": 7,
-    "tags": ["nagadatta", "exploration"],
+    "importance": 6.9,
+    "tags": [
+      "nagadatta",
+      "exploration"
+    ],
     "text": "Nagadatta has shown me several unusual locations in the forest."
   },
   {
     "id": 23,
-    "importance": 7,
-    "tags": ["forest", "history"],
+    "importance": 6.9,
+    "tags": [
+      "forest",
+      "history"
+    ],
     "text": "Some paths appear older than the village itself."
   },
   {
     "id": 24,
-    "importance": 8,
-    "tags": ["chant", "temple"],
+    "importance": 7.9,
+    "tags": [
+      "chant",
+      "temple"
+    ],
     "text": "The Chant performed by the temple changes slightly each year."
   },
   {
     "id": 25,
-    "importance": 7,
-    "tags": ["observation"],
+    "importance": 6.9,
+    "tags": [
+      "observation"
+    ],
     "text": "Most people never notice."
   },
   {
     "id": 26,
-    "importance": 6,
-    "tags": ["nara"],
+    "importance": 5.9,
+    "tags": [
+      "nara"
+    ],
     "text": "I asked Nara about it once."
   },
   {
     "id": 27,
-    "importance": 6,
-    "tags": ["nara", "avoidance"],
+    "importance": 5.9,
+    "tags": [
+      "nara",
+      "avoidance"
+    ],
     "text": "She changed the subject."
   },
   {
     "id": 28,
-    "importance": 8,
-    "tags": ["family", "loss"],
+    "importance": 7.9,
+    "tags": [
+      "family",
+      "loss"
+    ],
     "text": "My grandfather's old belongings disappeared after his death."
   },
   {
     "id": 29,
-    "importance": 7,
-    "tags": ["mystery"],
+    "importance": 6.9,
+    "tags": [
+      "mystery"
+    ],
     "text": "Nobody could explain where they went."
   },
   {
     "id": 30,
-    "importance": 8,
-    "tags": ["doubt"],
+    "importance": 7.9,
+    "tags": [
+      "doubt"
+    ],
     "text": "I do not believe that explanation."
   }
 ]

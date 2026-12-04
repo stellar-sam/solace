@@ -1,0 +1,4 @@
+flask
+requests        # --llm ollama
+gpt4all         # --llm local
+google-genai    # --llm gemini

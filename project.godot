@@ -27,6 +27,10 @@ AudioGlobal="*res://audio_global.gd"
 
 window/stretch/scale=2.0
 
+[editor]
+
+movie_writer/movie_file="C:/Users/Sambhav Jain/Desktop/solace/recordings/rec2.avi"
+
 [input]
 
 chat={
